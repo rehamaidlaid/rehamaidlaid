@@ -2,15 +2,15 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=200&section=header&text=Hi%2C%20I'm%20YOUR%20NAME%20%F0%9F%8C%B8&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=your%20cute%20tagline%20goes%20here%20%E2%9C%A8&descAlignY=58&descSize=18" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=ffc4dd&height=200&section=header&text=hi%2C%20im%20reham%20%E2%99%A5&fontSize=44&fontColor=b83b78&animation=fadeIn&fontAlignY=38" width="100%" alt="header"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=FF69B4&center=true&vCenter=true&width=520&lines=Building+pretty+things+%F0%9F%8E%80;Learning+something+new+every+day+%F0%9F%8C%B7;Coffee+%E2%98%95+%2B+code+%F0%9F%92%97+%3D+happy" alt="typing animation"/>
 
 <br/>
 
 ![Status](https://img.shields.io/badge/Status-Open_to_Work-ff69b4?style=for-the-badge&labelColor=3a2a33)
-![Focus](https://img.shields.io/badge/Focus-YOUR_FOCUS_AREA-ffb6c1?style=for-the-badge&labelColor=3a2a33)
-![Location](https://img.shields.io/badge/Based_in-YOUR_CITY-f78fb3?style=for-the-badge&labelColor=3a2a33)
+![Focus](https://img.shields.io/badge/Focus-Cybersecurity-ffb6c1?style=for-the-badge&labelColor=3a2a33)
+![Location](https://img.shields.io/badge/Based_in-DC_%2F_Virginia-f78fb3?style=for-the-badge&labelColor=3a2a33)
 
 </div>
 
@@ -79,6 +79,6 @@ Information Technology student with a love for pastel UIs, practicing hands-on c
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" width="100%" alt="footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=ffc4dd&height=120&section=footer" width="100%" alt="footer"/>
 
 </div>
