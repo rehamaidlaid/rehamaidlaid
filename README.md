@@ -16,18 +16,18 @@
 
 ---
 
-## 🌷 About me
+## . ꕤ ｡° About me . ꕤ ｡°
 
 Information Technology student with a love for pastel UIs, practicing hands-on challenges on TryHackMe, and solving problems one puzzle at a time. 🎧
 
 - 🎀 **Currently building:** A cybersecurity home lab using virtual machines (VirtualBox), with a Kali Linux attacker, a Windows target, and Splunk to monitor and detect the attacks
 - 🌸 **Looking for:** An internship in my field, and ways to combine my love of video games with cybersecurity 🎮
 - 🌷 **Learning:** Wireshark, Nmap, and Splunk, plus new methods like threat hunting, network traffic analysis, and the MITRE ATT&CK framework
-- 💌 **Ask me about:** Roblox game development and chess ♟️
+- ♡ **Ask me about:** Roblox game development and chess ♟️
 
 ---
 
-## 🎀 My Toolkit
+## ♡☁️ My Toolkit ☁️♡
 
 <div align="center">
 
@@ -48,7 +48,7 @@ Information Technology student with a love for pastel UIs, practicing hands-on c
 
 <div align="center">
 
-coming soon... 💖
+coming soon... ♡
 
 </div>
 
