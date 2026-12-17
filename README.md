@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="banner.svg" width="100%" alt="hi, im reham"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=ffc4dd&height=200&section=header&text=hi%2C%20im%20reham%20%E2%99%A5&fontSize=44&fontColor=b83b78&animation=fadeIn&fontAlignY=38" width="100%" alt="header"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=FF69B4&center=true&vCenter=true&width=520&lines=Building+pretty+things+%F0%9F%8E%80;Learning+something+new+every+day+%F0%9F%8C%B7;Coffee+%E2%98%95+%2B+code+%F0%9F%92%97+%3D+happy" alt="typing animation"/>
 
