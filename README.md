@@ -24,7 +24,6 @@ Information Technology student with a love for pastel UIs, practicing hands-on c
 - 🌸 **Looking for:** An internship in my field, and ways to combine my love of video games with cybersecurity 🎮
 - 🌷 **Learning:** Wireshark, Nmap, and Splunk, plus new methods like threat hunting, network traffic analysis, and the MITRE ATT&CK framework
 - 💌 **Ask me about:** Roblox game development and chess ♟️
-- ✨ **Fun fact:** SOMETHING ABOUT YOU
 
 ---
 
@@ -32,8 +31,8 @@ Information Technology student with a love for pastel UIs, practicing hands-on c
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-ff69b4?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-ff85a2?style=flat-square&logo=javascript&logoColor=white)
+![Metasploit](https://img.shields.io/badge/Metasploit-ff69b4?style=flat-square&logo=metasploit&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-ff85a2?style=flat-square&logo=wireshark&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-f78fb3?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-ffb6c1?style=flat-square&logo=css3&logoColor=white)
 ![React](https://img.shields.io/badge/React-ff9ec4?style=flat-square&logo=react&logoColor=white)
@@ -43,17 +42,15 @@ Information Technology student with a love for pastel UIs, practicing hands-on c
 
 </div>
 
-> 💡 Swap in your own tools at [shields.io](https://shields.io) and [simpleicons.org](https://simpleicons.org). Keep the pink hex colors so it all matches!
-
 ---
 
 ## 🌸 Featured Projects
 
-| Project | What it does | Tech |
-|:--|:--|:--|
-| 🎀 [**Project One**](https://github.com/rehamaidlaid/project-one) | One cute sentence about it | Python |
-| 🌷 [**Project Two**](https://github.com/rehamaidlaid/project-two) | One cute sentence about it | React |
-| 💖 [**Project Three**](https://github.com/rehamaidlaid/project-three) | One cute sentence about it | JS |
+<div align="center">
+
+coming soon... 💖
+
+</div>
 
 ---
 
